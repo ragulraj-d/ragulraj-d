@@ -1,122 +1,192 @@
- <div align="center">
+&#x20;\<div align="center">
 
-# 👋 Hey, I'm Ragulraj!
+\<img src="./assets/ragulraj-clay-banner.png" width="100%" alt="Ragulraj 3D claymorphism developer banner"/>
 
-### Technical Instructor · Developer · AI Automation Builder
+\<br/>
 
-**I teach what I build, and I build what I teach.**
+\<img src="[https://readme-typing-svg.demolab.com?font=Fredoka&weight=700&size=25&duration=2500&pause=700&color=9670E8&center=true&vCenter=true&width=650&lines=Welcome+to+my+Digital+World!;Technical+Instructor+%7C+Developer;AI+%26+Automation+Builder;Building+Ideas+into+Real+Products](https://readme-typing-svg.demolab.com?font=Fredoka\&weight=700\&size=25\&duration=2500\&pause=700\&color=9670E8\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+Digital+World!;Technical+Instructor+%7C+Developer;AI+%26+Automation+Builder;Building+Ideas+into+Real+Products)" />
 
-Building technology, simplifying learning, and turning ideas into working products.
+\<br/>
 
-🇮🇳 Made in India · 10,000+ Learners Trained
 
-[Portfolio](https://ragulrajportfolio.web.app/) · [GitHub](https://github.com/ragulraj-d) · [LinkedIn](https://www.linkedin.com/)
+\
 
-</div>
 
----
-
-## 🎮 PLAYER PROFILE
-
-| Attribute | Profile |
-|:---|:---|
-| 🎯 Current Role | Technical Instructor & Developer |
-| 🧠 Focus | AI · Automation · Cybersecurity |
-| 💻 Development | Python · Flutter · Web Development |
-| 🏗️ Building | Digital Products & AI-powered Applications |
-| 🎓 Mission | Making Technology Accessible |
+\</div>
 
 ---
 
-## 🏆 ACHIEVEMENT BOARD
+\<div align="center">
 
-| Achievement | Milestone |
-|:---|:---|
-| 🎓 Knowledge Sharer | 10,000+ learners trained |
-| 🛠️ Product Builder | Multiple digital products |
-| 🤖 AI Explorer | AI & automation projects |
-| 🇮🇳 Indian Innovator | Building technology from India |
+# 🎮 PLAYER PROFILE
 
----
+*Every idea starts with curiosity. Every project is another level.*
 
-## 🚀 FEATURED PROJECTS
+\</div>
 
-<div align="center">
-
-| 🧩 PROJECT | DESCRIPTION | STATUS |
-|:---|:---|:---|
-| [SHIVORAA Toolkit](https://toolkit.shivoraa.in/) | 400+ browser-based tools | 🟢 Live |
-| [SHIVORAA](https://shivoraa.in/) | Technology and product ecosystem | 🟢 Live |
-| [BharatNeedhi](https://bharatneedhi.web.app/) | AI legal rights assistant | 🟢 Live |
-| [Mera Buddy](https://merabuddy-app.web.app/) | Defence aspirant OLQ tracker | 🟢 Live |
-| [Defence Prep Portal](https://defenceprep-portal.web.app/) | AFCAT, CAPF AC & SSB preparation | 🟢 Live |
-| [Syncoraa](https://syncoraa.web.app/) | Peer-to-peer file transfer | 🟢 Live |
-| [AllCodeIn](https://allcodein.com/) | Browser-based cloud IDE | 🟢 Live |
-
-</div>
-
-[Explore all projects →](https://ragulrajportfolio.web.app/projects)
+| PLAYER ATTRIBUTE  | DETAILS                       |
+| :---------------- | :---------------------------- |
+| 🎓 Class          | Technical Instructor          |
+| 💻 Specialisation | Python & Software Development |
+| 🤖 Power          | AI & Automation               |
+| ☁️ Environment    | Cloud & Technology            |
+| 🛠️ Mission       | Build useful digital products |
+| 🇮🇳 Origin       | India                         |
 
 ---
 
-## 🧰 SKILL INVENTORY
+\<div align="center">
 
-**Programming & Development**
+# 🏆 ACHIEVEMENT UNLOCKED
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+\</div>
 
-**AI & Automation**
+\<table>
+\<tr>
+\<td align="center" width="33%">
+\<img src="[https://img.icons8.com/3d-fluency/100/graduation-cap.png](https://img.icons8.com/3d-fluency/100/graduation-cap.png)" width="65"/>
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+### 🎓 Educator
 
-**Cloud & Cybersecurity**
+Knowledge Sharing
 
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+\</td>
+\<td align="center" width="33%">
+\<img src="[https://img.icons8.com/3d-fluency/100/laptop.png](https://img.icons8.com/3d-fluency/100/laptop.png)" width="65"/>
 
----
+### 💻 Builder
 
-## 📜 CERTIFICATION COLLECTION
+Product Development
 
-- Oracle Cloud Infrastructure
-- Google Certified Educator
-- Microsoft SC-200
-- Palo Alto Cybersecurity
+\</td>
+\<td align="center" width="33%">
+\<img src="[https://img.icons8.com/3d-fluency/100/artificial-intelligence.png](https://img.icons8.com/3d-fluency/100/artificial-intelligence.png)" width="65"/>
 
----
+### 🤖 AI Explorer
 
-## 📊 DEVELOPER ANALYTICS
+Intelligent Systems
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ragulraj-d&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ragulraj-d&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" width="48%" />
-
-<img src="https://streak-stats.demolab.com?user=ragulraj-d&theme=tokyonight&hide_border=true&border_radius=15" width="70%" />
-
-</div>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 🌐 LET'S CONNECT
+\<div align="center">
 
-<div align="center">
+# 🚀 PROJECT ARCADE
 
-**Have an idea? Let's turn it into something real.**
+*Choose a project. Explore the build. Discover what's possible.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C4AB6?style=for-the-badge)](https://ragulrajportfolio.web.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/ragulraj-d)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
+\</div>
+
+\<table> \<tr> \<td width="50%" align="center">
+
+### 🧰 SHIVORAA TOOLKIT
+
+400+ browser-based tools
+
+[EXPLORE PROJECT ↗](https://toolkit.shivoraa.in/)
+
+\</td> \<td width="50%" align="center">
+
+### 🌐 PERSONAL PORTFOLIO
+
+My professional journey and work
+
+[EXPLORE PORTFOLIO ↗](https://ragulrajportfolio.web.app/)
+
+\</td> \</tr> \</table>
 
 ---
 
-*Designed with curiosity. Built with purpose. Powered by innovation.*
+\<div align="center">
 
-</div>
+# 🧩 TECHNOLOGY INVENTORY
+
+*My tools, my equipment, my development arsenal.*
+
+### 🐍 Programming
+
+\<img src="[https://skillicons.dev/icons?i=python,js,html,css,flutter,sql&theme=light](https://skillicons.dev/icons?i=python,js,html,css,flutter,sql\&theme=light)" />
+
+### 🤖 AI & Machine Learning
+
+\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch&theme=light](https://skillicons.dev/icons?i=tensorflow,pytorch\&theme=light)" />
+
+### ☁️ Cloud & Development
+
+\<img src="[https://skillicons.dev/icons?i=oracle,firebase,git,github,vscode,docker&theme=light](https://skillicons.dev/icons?i=oracle,firebase,git,github,vscode,docker\&theme=light)" />
+
+### 🗄️ Backend & Databases
+
+\<img src="[https://skillicons.dev/icons?i=fastapi,flask,mysql,postgres,mongodb&theme=light](https://skillicons.dev/icons?i=fastapi,flask,mysql,postgres,mongodb\&theme=light)" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+# 📜 CERTIFICATION COLLECTION
+
+| 🏅 Certification            | Issuer    |
+| :-------------------------- | :-------- |
+| Oracle Cloud Infrastructure | Oracle    |
+| Google Certified Educator   | Google    |
+| SC-200                      | Microsoft |
+| Cybersecurity Certification | Palo Alto |
+
+\</div>
+
+---
+
+\<div align="center">
+
+# 📊 DEVELOPER CONTROL ROOM
+
+### GitHub Statistics
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ragulraj-d&show_icons=true&theme=midnight-purple&hide_border=true&border_radius=20](https://github-readme-stats.vercel.app/api?username=ragulraj-d\&show_icons=true\&theme=midnight-purple\&hide_border=true\&border_radius=20)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ragulraj-d&layout=compact&theme=midnight-purple&hide_border=true&border_radius=20](https://github-readme-stats.vercel.app/api/top-langs/?username=ragulraj-d\&layout=compact\&theme=midnight-purple\&hide_border=true\&border_radius=20)" />
+
+\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=ragulraj-d&theme=midnight-purple&hide_border=true&border_radius=20](https://streak-stats.demolab.com?user=ragulraj-d\&theme=midnight-purple\&hide_border=true\&border_radius=20)" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+# 🐍 CONTRIBUTION QUEST
+
+*Every contribution moves the journey forward.*
+
+\<img src="[https://raw.githubusercontent.com/ragulraj-d/ragulraj-d/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/ragulraj-d/ragulraj-d/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution animation"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+# 🌍 CONNECT & COLLABORATE
+
+### Got an interesting idea? Let's build something meaningful.
+
+
+\
+
+
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:9670E8,50:5140A8,100:25234A&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:9670E8,50:5140A8,100:25234A\&section=footer)" width="100%"/>
+
+**BUILD • TEACH • INNOVATE**
+
+*Designed with curiosity. Built with purpose.*
+
+\</div>
