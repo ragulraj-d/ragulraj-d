@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ragulraj — Build, Teach, Innovate](./assets/ragulraj-clay-banner.png)
+![Ragulraj — Build, Teach, Innovate](/ragulraj-clay-banner.png)
 
 # 👋 Hey, I'm Ragulraj!
 
